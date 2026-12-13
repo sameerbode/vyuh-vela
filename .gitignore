@@ -1,0 +1,26 @@
+# Logs
+*.log
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data caches (large — do not commit)
+*.parquet
+*.zip
